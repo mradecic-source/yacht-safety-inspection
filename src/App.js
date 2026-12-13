@@ -680,14 +680,12 @@ useEffect(() => {
 
  
 
- const menuItems = [
+const menuItems = [
   "Dashboard",
   "Vessel Management",
   "Daily Checklists",
   "Comprehensive Checklists",
   "Inspection Records",
-  "Deficiencies",
-  "Reports",
   "Safety Resources",
 ];
 
@@ -1076,7 +1074,7 @@ function resetVesselForm() {
            <div className="stats-grid">
   <div className="stat-card">
     <span>Inspections</span>
-    <strong>0</strong>
+    <strong>{inspectionRecords.length}</strong>
     <small>Total completed</small>
   </div>
 
